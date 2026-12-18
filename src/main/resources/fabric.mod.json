@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "disablekeyboardnavigation",
+	"version": "${version}",
+	"name": "DisableKeyboardNavigation",
+	"description": "Disables Minecraft's Keyboard navigation on menus",
+	"authors": [
+		"Guaxinim5573"
+	],
+	"contact": {
+		"homepage": "https://github.com/Guaxinim5573/DisableKeyboardNavigation/",
+		"sources": "https://github.com/Guaxinim5573/DisableKeyboardNavigation"
+	},
+	"license": "MIT",
+	"icon": "assets/disablekeyboardnavigation/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [],
+		"client": []
+	},
+	"mixins": [
+		{
+			"config": "disablekeyboardnavigation.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
